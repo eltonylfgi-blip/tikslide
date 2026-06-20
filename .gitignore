@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# venv
+.venv/
+venv/
+env/
+
+# tests / tooling
+.pytest_cache/
+.coverage
+htmlcov/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# local output
+*.md.out
+out/
+tmp/
+
+# secrets — never commit API keys
+.env
+
+# personal notes (not part of the public repo)
+PASOS_PARA_TONY.txt
+test.md

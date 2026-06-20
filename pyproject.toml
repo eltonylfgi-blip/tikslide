@@ -1,0 +1,39 @@
+[project]
+name = "tikslide"
+version = "0.1.0"
+description = "Read a TikTok photo slideshow (carousel) as clean, per-slide Markdown text."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "YOUR_NAME", email = "you@example.com" }]
+keywords = ["tiktok", "slideshow", "carousel", "photo", "ocr", "markdown", "transcript"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+# Base install works out of the box with a Gemini API key (free tier is enough).
+dependencies = [
+    "google-genai>=0.3.0",
+    "httpx>=0.24",
+]
+
+[project.optional-dependencies]
+# Local audio transcription fallback (heavier; only if you want offline audio).
+whisper = ["faster-whisper>=1.0"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+tikslide = "tikslide.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/YOUR_USER/tikslide"
+Issues = "https://github.com/YOUR_USER/tikslide/issues"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["tikslide*"]
