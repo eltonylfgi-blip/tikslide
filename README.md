@@ -9,19 +9,27 @@ tikslide "https://www.tiktok.com/@user/photo/123..." -o post.md
 ```
 
 ```markdown
-# 7 mistakes that kill small businesses
-> Source: https://www.tiktok.com/@user/photo/123…  ·  @user  ·  7 slides
+# UI/UX Principles — design tips
+> Source: https://www.tiktok.com/@job.emmanuel.dev/photo/…  ·  @job.emmanuel.dev  ·  5 slides
 
 ## Slide 1
-7 mistakes that kill small businesses 💀
+UI/UX Principles
+Design better products people actually enjoy using.
 
 ## Slide 2
-1. No follow-up. 80% of sales happen after the 5th contact.
+01. Simplicity
+Remove unnecessary elements. Focus only on what helps users complete their task faster.
 
-…
+## Slide 3
+Clean Interface … Cluttered Interface … Less friction = better experience.
 
-## Audio
-"Okay so number one, and people hate hearing this…"
+## Slide 4
+02. Consistency
+Use the same colors, spacing, typography, and button styles throughout your product.
+
+## Slide 5
+03. Visual Hierarchy
+Guide users naturally by making the most important information stand out first.
 ```
 
 > Most tools that touch TikTok photo posts just dump the raw images as files. `tikslide` answers the question you actually have: **what does the slideshow *say*?**

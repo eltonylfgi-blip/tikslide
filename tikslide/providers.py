@@ -160,7 +160,7 @@ def _openrouter(image_paths: List[str]) -> Extraction:
     model = os.environ.get("OPENROUTER_VISION_MODEL", "google/gemini-2.0-flash-exp:free")
     data = _openai_compat(
         "https://openrouter.ai/api/v1/chat/completions", key, model, image_paths,
-        extra_headers={"HTTP-Referer": "https://github.com/YOUR_USER/tikslide", "X-Title": "tikslide"})
+        extra_headers={"HTTP-Referer": "https://github.com/eltonylfgi-blip/tikslide", "X-Title": "tikslide"})
     return _to_extraction(data, f"openrouter:{model}")
 
 
